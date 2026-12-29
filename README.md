@@ -8,6 +8,17 @@
 **Email:** juliusjaramillo08@gmail.com
 
 ---
+Executive Summary
+
+Cloud networks control which systems can communicate, which are exposed to the internet, and which stay private. Mistakes here can leave internal systems open to attack or stop services from working.
+
+This training series covers building, securing and troubleshooting networks in Amazon Web Services (AWS). Across five completed labs, I set up traffic routing and firewall rules, separated private resources from internet-facing ones, and launched a private server that accepts traffic only from a designated public server. I also connected two private networks, and diagnosed and fixed blocked connections between servers.
+
+Together, these labs show practical skills in network segmentation, access control and fault-finding, which support cloud support, network operations and security analyst work.
+
+Tools: AWS VPC, EC2, AWS CLI, security groups, network ACLs, route tables, VPC peering
+
+---
 
 ## I'm starting the AWS Networking Series!
 
