@@ -49,3 +49,11 @@ Networks are systems that connect computers, servers, and other devices so they 
 A Virtual Private Cloud (VPC) is a logically isolated virtual network within a cloud provider’s infrastructure where you can launch and manage cloud resources securely. It allows you to define your own IP address range, create subnets, configure routing, and control inbound and outbound traffic using security groups and network access control lists. A VPC gives you full control over your cloud networking environment while benefiting from the scalability and reliability of the cloud, making it the foundation for secure and well-architected cloud applications.
 
 ---
+Conclusion
+
+This series took me from basic networking concepts to building and troubleshooting networks in AWS. The main lesson was that a working connection depends on several layers agreeing with each other: routing, security groups, network ACLs and addressing. One wrong setting in any layer can block legitimate traffic or expose a system that should be private.
+
+Troubleshooting taught me the most. When traffic between servers failed, checking each layer in order was more reliable than changing settings and hoping for a result. The same method applies to security work, where understanding how traffic should flow makes unusual activity easier to recognise.
+
+My next step would be to turn on VPC Flow Logs and send them to a monitoring tool, so that I can see which connections are allowed or rejected. This would link the networks I built with the log analysis and investigation skills I'm developing for a security operations role.
+---
