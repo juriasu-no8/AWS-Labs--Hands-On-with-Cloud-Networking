@@ -56,4 +56,5 @@ This series took me from basic networking concepts to building and troubleshooti
 Troubleshooting taught me the most. When traffic between servers failed, checking each layer in order was more reliable than changing settings and hoping for a result. The same method applies to security work, where understanding how traffic should flow makes unusual activity easier to recognise.
 
 My next step would be to turn on VPC Flow Logs and send them to a monitoring tool, so that I can see which connections are allowed or rejected. This would link the networks I built with the log analysis and investigation skills I'm developing for a security operations role.
+
 ---
